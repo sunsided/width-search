@@ -28,7 +28,7 @@ width-search = "0.3"
 
 Enable `features = ["sas-plus"]` to search `sas_plus::Task`s directly.
 
-Part of the [planning and search crates](https://sunsided.github.io/planning-and-search/); see also this crate's [overview page](https://sunsided.github.io/planning-and-search/crates/width-search/).
+Part of the [planning and search crates](https://planningandsearch.rs/); see also this crate's [overview page](https://planningandsearch.rs/crates/width-search/).
 
 ## Usage
 
